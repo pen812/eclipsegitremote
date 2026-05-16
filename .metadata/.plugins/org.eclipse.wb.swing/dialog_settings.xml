@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.wb.internal.swing.model.property.editor.border.BorderDialog">
+		<item key="x" value="484"/>
+		<item key="y" value="187"/>
+		<item key="width" value="473"/>
+		<item key="height" value="478"/>
+	</section>
+	<section name="org.eclipse.wb.internal.swing.model.property.editor.font.FontDialog">
+		<item key="x" value="471"/>
+		<item key="y" value="168"/>
+		<item key="width" value="498"/>
+		<item key="height" value="516"/>
+	</section>
+	<section name="org.eclipse.wb.internal.swing.model.property.editor.models.combo.ComboBoxModelDialog">
+		<item key="x" value="487"/>
+		<item key="y" value="244"/>
+		<item key="width" value="466"/>
+		<item key="height" value="364"/>
+	</section>
+</section>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;Z.BascDao.java&apos; to &apos;BaseDao.java&apos;&#x0D;&#x0A;- Original project: &apos;ZJX&apos;&#x0D;&#x0A;- Original element: &apos;Z.BascDao.java&apos;&#x0D;&#x0A;- Renamed element: &apos;Z.BaseDao.java&apos;" description="Rename compilation unit &apos;BascDao.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;Z{BascDao.java" name="BaseDao.java" references="false" stamp="1762658676144" version="1.0"/>
+</session>

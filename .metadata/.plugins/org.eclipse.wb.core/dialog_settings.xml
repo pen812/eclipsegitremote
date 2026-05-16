@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.wb.internal.core.model.property.editor.string.StringPropertyDialog">
+		<item key="x" value="458"/>
+		<item key="y" value="255"/>
+		<item key="width" value="524"/>
+		<item key="height" value="343"/>
+	</section>
+	<section name="org.eclipse.wb.internal.core.model.util.RenameConvertSupport$RenameDialog">
+		<item key="x" value="458"/>
+		<item key="y" value="276"/>
+		<item key="width" value="525"/>
+		<item key="height" value="300"/>
+	</section>
+	<section name="org.eclipse.wb.internal.core.model.property.order.ReorderDialog">
+		<item key="x" value="463"/>
+		<item key="y" value="239"/>
+		<item key="width" value="515"/>
+		<item key="height" value="375"/>
+	</section>
+</section>
